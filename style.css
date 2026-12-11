@@ -172,3 +172,10 @@ dialog small{color:var(--coral)}
 .voice-note{position:fixed;z-index:19;top:80px;right:var(--pad);margin:0;max-width:30ch;text-align:right;font:500 10px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--bone);opacity:.75;text-shadow:0 1px 8px #000;pointer-events:none}
 .voice-note:empty{display:none}
 @media (max-width:700px){.voice-note{top:90px;font-size:9px}}
+/* Closing drawing: bone ink traced from scene 20, painted in as the closing screen arrives (ink.js). */
+.closing{overflow:hidden}
+.closing>*:not(.ink-drawing){position:relative;z-index:1}
+.ink-drawing{position:absolute;z-index:0;width:min(1400px,110%);right:-18%;top:50%;transform:translateY(-50%);opacity:.34;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 52%);mask-image:linear-gradient(90deg,transparent 8%,#000 52%)}
+.ink-drawing img{display:block;width:100%;height:auto}
+.ink-drawing canvas{position:absolute;inset:0;width:100%;height:100%}
+@media (max-width:700px){.ink-drawing{width:190%;right:-70%;top:30%;opacity:.26}}
