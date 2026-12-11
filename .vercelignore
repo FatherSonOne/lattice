@@ -1,0 +1,5 @@
+editorial/
+preview.cjs
+README.md
+**/__pycache__/
+.DS_Store

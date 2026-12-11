@@ -1,0 +1,25 @@
+/* Seams: sections meet along contour lines cut from the geologic cartography film (0078),
+   never a straight edge. seams.js passes --seam-p (0 to 1) as the edge crosses the viewport,
+   so two layered contours slide against each other. With reduced motion, or without
+   JavaScript, the edge rests at its midpoint. */
+.seam{
+  --seam-a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V52C90 40 150 61 240 50S390 24 470 38 610 70 720 56 880 22 980 34 1120 60 1200 46V100Z'/%3E%3C/svg%3E");
+  --seam-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V44C70 56 160 30 260 42S430 66 540 50 700 26 800 40 960 64 1060 48 1160 38 1200 44V100Z'/%3E%3C/svg%3E");
+  --seam-wa:min(1400px,170vw);--seam-wb:min(980px,120vw);--seam-p:.5;--seam-h:clamp(80px,16vh,200px);
+  position:relative;z-index:2;height:0;pointer-events:none
+}
+.seam::before{
+  content:"";position:absolute;inset-inline:0;bottom:-1px;height:var(--seam-h);background:var(--seam-fill,#0c161d);
+  -webkit-mask-image:linear-gradient(transparent,#000 82%),var(--seam-a),var(--seam-b);
+  mask-image:linear-gradient(transparent,#000 82%),var(--seam-a),var(--seam-b);
+  -webkit-mask-repeat:no-repeat,repeat-x,repeat-x;mask-repeat:no-repeat,repeat-x,repeat-x;
+  -webkit-mask-size:100% 100%,var(--seam-wa) calc(56% + 32% * var(--seam-p)),var(--seam-wb) calc(86% - 28% * var(--seam-p));
+  mask-size:100% 100%,var(--seam-wa) calc(56% + 32% * var(--seam-p)),var(--seam-wb) calc(86% - 28% * var(--seam-p));
+  -webkit-mask-position:0 0,calc(var(--seam-p) * var(--seam-wa) * -.5) 100%,calc(var(--seam-p) * var(--seam-wb) * .6) 100%;
+  mask-position:0 0,calc(var(--seam-p) * var(--seam-wa) * -.5) 100%,calc(var(--seam-p) * var(--seam-wb) * .6) 100%;
+  -webkit-mask-composite:source-in,source-over;mask-composite:intersect,add,add
+}
+.seam-down::before{bottom:auto;top:-1px;transform:scaleY(-1)}
+@media(max-width:700px){.seam{--seam-h:clamp(50px,9svh,90px)}}
+.seam-contour{--seam-fill:#0c161d}
+.seam-fern{--seam-fill:#0f1d22}

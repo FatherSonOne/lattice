@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c161d">
+<title>Lattice · Archive</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="seams.css">
+<link rel="stylesheet" href="archive.css">
+<link rel="stylesheet" href="explore.css">
+<script defer src="explore.js" data-current="archive"></script>
+</head>
+<body class="archive-page">
+<a class="skip" href="#grid">Skip to the plates</a>
+<header class="mast solid">
+  <a class="wordmark" href="./"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 9.5v13L16 29 5 22.5v-13Z M16 3v26 M5 9.5l22 13 M27 9.5l-22 13"/></svg><span>Lattice</span></a>
+  <nav data-explore-slot aria-label="Archive"><a href="./">Journey</a></nav>
+</header>
+<main>
+  <section class="archive-head">
+    <p class="eyebrow">The archive · <span class="status">Proposed edit</span></p>
+    <h1>Every plate in <em>the album</em></h1>
+    <p class="archive-note"></p>
+    <div class="archive-controls" role="group" aria-label="Show">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="journey" aria-pressed="false">In the journey</button>
+      <button type="button" data-filter="still" aria-pressed="false">Stills</button>
+      <button type="button" data-filter="film" aria-pressed="false">Films</button>
+    </div>
+  </section>
+  <div class="seam seam-fern" aria-hidden="true"></div>
+  <div id="grid" class="archive-grid"></div>
+</main>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-media"></div>
+  <div class="viewer-foot"><div><small class="viewer-meta"></small><h2 id="viewer-title"></h2></div><div class="viewer-actions"><button type="button" class="prev" aria-label="Previous plate">←</button><button type="button" class="next" aria-label="Next plate">→</button><button type="button" class="close" aria-label="Close">×</button></div></div>
+</dialog>
+<script type="module" src="archive.js"></script>
+<script defer src="seams.js"></script>
+</body>
+</html>

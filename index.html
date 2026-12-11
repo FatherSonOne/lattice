@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c161d">
+<meta name="description" content="Lattice: a scroll journey from a river at dawn, through the sleeping machines of an old wilderness, into the lattice inside a single wing, and home by moonlight.">
+<title>Lattice · A QNTM Journey</title>
+<link rel="preload" href="fonts/schibsted-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/0001-poster.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="seams.css">
+<link rel="stylesheet" href="explore.css">
+<script defer src="motion/vendor/gsap.min.js"></script>
+<script defer src="motion/lettering.js"></script>
+<script defer src="motion/choreography.js"></script>
+<script defer src="explore.js" data-current="journey"></script>
+</head>
+<body>
+<a class="skip" href="#closing">Skip to the end of the journey</a>
+<header class="mast">
+  <a class="wordmark" href="#opening"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 9.5v13L16 29 5 22.5v-13Z M16 3v26 M5 9.5l22 13 M27 9.5l-22 13"/></svg><span>Lattice</span></a>
+  <nav data-explore-slot aria-label="Journey">
+    <a id="autoscroll" href="#journey" hidden>Autoscroll journey</a>
+    <button id="index-open" type="button" aria-haspopup="dialog"><span class="wide">Scene&nbsp;</span>index</button>
+    <button id="text-open" type="button" aria-haspopup="dialog"><span class="wide">Read as&nbsp;</span>text</button>
+  </nav>
+</header>
+<button id="pause-float" type="button" hidden>Pause</button>
+<div class="journey-rail" hidden>
+  <label class="sr" for="journey-scrub">Scrub through the journey</label>
+  <input id="journey-scrub" type="range" min="0" max="100" step="1" value="0">
+  <output for="journey-scrub" aria-hidden="true"><small></small><span>Lattice</span></output>
+  <a id="back-to-top" href="#opening" aria-label="Back to top" title="Back to top" hidden>↑</a>
+</div>
+<main>
+  <div id="journey">
+    <div id="stage" aria-hidden="true">
+      <div class="shots"></div>
+      <div class="stage-shade"></div>
+      <div class="cover">
+        <div class="cover-copy">
+          <p class="eyebrow"><span data-eyebrow>A QNTM Journey</span></p>
+          <h1>Lattice</h1>
+          <p class="logline"></p>
+        </div>
+        <div class="cover-foot"><a href="#journey" class="enter"><span class="circle-arrow">↓</span> Begin the journey</a><span class="status">Proposed edit</span></div>
+      </div>
+      <div class="captions"></div>
+    </div>
+    <div id="track"><section id="opening" class="marker" tabindex="-1" aria-label="Opening"></section></div>
+  </div>
+  <div class="seam seam-contour" aria-hidden="true"></div>
+  <section id="closing" class="closing" aria-labelledby="closing-title">
+    <p class="eyebrow">The palette of the journey</p>
+    <h2 id="closing-title">Basalt and <em>bone</em></h2>
+    <p class="closing-note">Five colours sampled from the plates: the black shore, the pine shadow, the wing's violet, the vein's coral glow and the pale crystal forest.</p>
+    <div class="swatches" id="swatches"></div>
+    <div class="end-links">
+      <a href="#opening">Return to the river ↑</a>
+      <a href="archive.html">Explore the archive →</a>
+      <a href="https://dream.qntmecos.com/">Magan’s Dream ↗</a>
+      <a href="https://ascend.qntmecos.com/">The Ascension ↗</a>
+    </div>
+    <p class="fine"><span class="status">Proposed edit</span> · Titles, captions and colour names are working titles.</p>
+  </section>
+</main>
+<dialog id="index" aria-labelledby="index-title">
+  <div class="dialog-head"><div><small>Lattice</small><h2 id="index-title">Scene index</h2></div><button class="close" type="button" aria-label="Close scene index">×</button></div>
+  <div class="index-list"></div>
+  <div class="dialog-foot"><a href="#closing">The palette ↓</a><a href="archive.html">Archive →</a></div>
+</dialog>
+<dialog id="text" aria-labelledby="text-title">
+  <div class="dialog-head"><div><small>Lattice</small><h2 id="text-title">The journey as text</h2></div><button class="close" type="button" aria-label="Close text">×</button></div>
+  <div class="text-body"></div>
+</dialog>
+<script type="module" src="journey.js"></script>
+<script defer src="seams.js"></script>
+</body>
+</html>
