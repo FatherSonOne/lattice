@@ -1,7 +1,7 @@
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
-const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.md':'text/plain; charset=utf-8','.mp4':'video/mp4','.webp':'image/webp','.pdf':'application/pdf','.jpg':'image/jpeg','.woff2':'font/woff2','.svg':'image/svg+xml','.txt':'text/plain; charset=utf-8'};
+const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.md':'text/plain; charset=utf-8','.mp4':'video/mp4','.webp':'image/webp','.pdf':'application/pdf','.jpg':'image/jpeg','.woff2':'font/woff2','.svg':'image/svg+xml','.txt':'text/plain; charset=utf-8','.mp3':'audio/mpeg'};
 http.createServer((req,res)=>{
   let pathname;
   try { pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname); } catch {res.writeHead(400).end();return}
@@ -19,4 +19,4 @@ http.createServer((req,res)=>{
     headers['Content-Length']=end-start+1;res.writeHead(status,headers);
     if(req.method==='HEAD')res.end();else{const stream=fs.createReadStream(file,{start,end});stream.on('error',()=>res.destroy());res.on('close',()=>stream.destroy());stream.pipe(res)}
   });
-}).listen(Number(process.argv[2]||4783),'127.0.0.1',()=>console.log('Lattice preview ready'));
+}).listen(Number(process.argv[2]||4790),'127.0.0.1',()=>console.log('Lattice preview ready'));

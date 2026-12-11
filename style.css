@@ -167,3 +167,8 @@ dialog small{color:var(--coral)}
   .cap .line{font-size:24px}
   .cover-foot{padding:6px 0}
 }
+/* Spoken captions: the toggle sits in the masthead; the AI-voice disclosure shows while sound is on. */
+#voice-toggle[aria-pressed=true]{color:var(--coral)}
+.voice-note{position:fixed;z-index:19;top:80px;right:var(--pad);margin:0;max-width:30ch;text-align:right;font:500 10px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--bone);opacity:.75;text-shadow:0 1px 8px #000;pointer-events:none}
+.voice-note:empty{display:none}
+@media (max-width:700px){.voice-note{top:90px;font-size:9px}}

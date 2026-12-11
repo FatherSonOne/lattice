@@ -1,4 +1,5 @@
 import { installScrollControls } from './scroll-controls.js';
+import { installVoice } from './voice.js';
 
 // story.json owns the story: order, captions, transitions, framing and palette.
 const story = await fetch('story.json').then(r => r.json());
@@ -158,12 +159,15 @@ function draw() {
   if (reduced) {
     shots.forEach((x, k) => { x.shot.classList.toggle('on', k === i); x.caption.classList.toggle('on', k === i && (k > 0 || y > layout[0].height * .35)); });
     cover.classList.toggle('on', i === 0 && y < layout[0].height * .35);
+    voice?.update(i, i > 0 || y > layout[0].height * .35);
     return;
   }
   const t = timeAt(y);
   timeline.time(t, false);
   cover.inert = t > 3.6;
   syncFilms(t);
+  const q = shots[i].q;
+  voice?.update(i, t >= q.start + q.settle && t < q.start + q.length);
 }
 function request() { if (!scheduled) { scheduled = true; requestAnimationFrame(draw); } }
 
@@ -171,6 +175,7 @@ function request() { if (!scheduled) { scheduled = true; requestAnimationFrame(d
 // runs at 1x, which moves about one viewport every 7 s.
 function nextPosition(y, elapsed) {
   const t = timeAt(y), i = locate(y), x = shots[i];
+  if (voice?.holds(i, t)) return y;
   const local = t - x.q.start;
   const v = x.media;
   if (v && v.tagName === 'VIDEO' && local >= 0 && local < x.s.media.duration - .12 && v.readyState >= 2) {
@@ -182,6 +187,7 @@ function nextPosition(y, elapsed) {
   } else if (native) { native.media?.pause(); native = null; }
   return yAt(t + elapsed / 1000);
 }
+const voice = installVoice({ story, plan, reducedNow: () => reduced });
 const controls = installScrollControls({
   positionName(y) {
     if (y >= $('#closing').offsetTop - innerHeight * .5) return ['The end', 'The palette'];

@@ -43,6 +43,11 @@ for i, q in enumerate(plan):
 caps = []
 for q in plan:
     s = q['s']; e = html.escape
+    if s.get('voice'):
+        # Spoken caption: starts when the line settles, like the page (choreography.js schedule).
+        settle = 4.4 if q is plan[0] else q['enter'] * .85
+        caps.append(f'<audio id="a-{s["id"]}" class="clip" src="../{s["voice"]}" preload="auto" data-start="{q["start"] + settle:.6f}" '
+                    f'data-duration="{s["voiceDuration"]:.6f}" data-track-index="{100 + s["n"]}" data-volume="1"></audio>')
     caps.append(f'<div class="cap" id="cap-{s["id"]}"><p class="eyebrow">Movement {ROMAN[s["movement"]]} · {e(story["movements"][s["movement"]]["title"])}<span class="num">{s["n"]:02d}</span></p><p class="line">{e(s["caption"])}</p></div>')
 
 page = f'''<!doctype html>
