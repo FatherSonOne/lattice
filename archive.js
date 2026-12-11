@@ -23,6 +23,7 @@ function render(filter) {
     const items = archive.items.filter(it => it.movement === k && (filter === 'all' || (filter === 'journey' ? it.scene : it.kind === filter)));
     if (!items.length) return;
     const section = document.createElement('section');
+    section.id = 'm-' + (k + 1);
     section.innerHTML = `<h2>${ROMAN[k]} · ${esc(m.title)} <span>${items.length}</span></h2><ul></ul>`;
     const ul = section.querySelector('ul');
     for (const it of items) {
@@ -63,3 +64,37 @@ document.querySelectorAll('[data-filter]').forEach(b => b.addEventListener('clic
   render(b.dataset.filter);
 }));
 render('all');
+
+// ---- Sticky card stack: one card per movement. Each card sticks as the next slides over it,
+// and the one underneath recedes. Layout is plain position: sticky; the recede is a small
+// scroll-linked transform (no smoothing, native scroll). Reduced motion keeps a plain list.
+const stack = $('#stack');
+const reducedQuery = matchMedia('(prefers-reduced-motion: reduce)');
+story.movements.forEach((m, k) => {
+  const scenes = story.scenes.filter(s => s.movement === k);
+  const lead = scenes.find(s => s.media.kind === 'still') || scenes[0];
+  const plate = lead.media.kind === 'film' ? lead.media.poster : lead.media.src;
+  const count = archive.items.filter(it => it.movement === k).length;
+  stack.insertAdjacentHTML('beforeend', `<li class="card" style="--i:${k}"><a href="#m-${k + 1}">` +
+    `<img src="${plate}" alt="" loading="${k < 2 ? 'eager' : 'lazy'}" decoding="async">` +
+    `<span class="card-body"><small>Movement ${ROMAN[k]} · ${scenes.length} scenes · ${count} plates</small>` +
+    `<strong>${esc(m.title)}</strong><span class="job">${esc(m.job)}</span><span class="go">See the plates →</span></span></a></li>`);
+});
+const cards = [...stack.children];
+let ticking = false;
+function recede() {
+  ticking = false;
+  const h = innerHeight;
+  cards.forEach((card, i) => {
+    const next = cards[i + 1];
+    if (!next || reducedQuery.matches) { card.style.removeProperty('--p'); return; }
+    const top = next.getBoundingClientRect().top;
+    const p = Math.min(1, Math.max(0, (h * .78 - top) / (h * .54)));
+    card.style.setProperty('--p', p.toFixed(3));
+  });
+}
+const ask = () => { if (!ticking) { ticking = true; requestAnimationFrame(recede); } };
+addEventListener('scroll', ask, { passive: true });
+addEventListener('resize', ask);
+reducedQuery.addEventListener('change', ask);
+recede();
