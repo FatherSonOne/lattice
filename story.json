@@ -3,7 +3,14 @@
  "status": "Proposed edit",
  "eyebrow": "A QNTM Journey",
  "logline": "A walk from a river at dawn, down past the sleeping machines of an old wilderness, into the lattice inside a single wing, and back up the mountain by moonlight.",
- "voice": "second person, present tense",
+ "voice": {
+  "provider": "OpenAI",
+  "model": "gpt-4o-mini-tts",
+  "voice": "marin",
+  "instructions": "Narrate a quiet, wondering nature film to one listener. Warm, unhurried, close to the microphone, never theatrical. Leave a small breath at each full stop. Speak plainly; no announcer tone.",
+  "disclosure": "Narration is an AI-generated voice",
+  "status": "working"
+ },
  "titleStatus": "working",
  "palette": [
   {
@@ -171,7 +178,9 @@
     }
    },
    "dwell": 2.6,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 5.4,
+   "voice": "voice/river-beach-at-morning.mp3"
   },
   {
    "id": "flooded-woodland-low-sun",
@@ -211,7 +220,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 5.6,
+   "voice": "voice/flooded-woodland-low-sun.mp3"
   },
   {
    "id": "pines-in-shafts-of-light",
@@ -251,7 +262,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 5.5,
+   "voice": "voice/pines-in-shafts-of-light.mp3"
   },
   {
    "id": "stone-guardians-in-the-falls",
@@ -290,7 +303,9 @@
     }
    },
    "dwell": 1.8,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 5.35,
+   "voice": "voice/stone-guardians-in-the-falls.mp3"
   },
   {
    "id": "a-guardian-asleep-under-moss",
@@ -330,7 +345,9 @@
     }
    },
    "dwell": 1.8,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 5.55,
+   "voice": "voice/a-guardian-asleep-under-moss.mp3"
   },
   {
    "id": "oracle-machine-in-the-roots",
@@ -379,7 +396,9 @@
      0.5
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.5,
+   "voice": "voice/oracle-machine-in-the-roots.mp3"
   },
   {
    "id": "astronomical-ring-among-blossoms",
@@ -418,7 +437,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.65,
+   "voice": "voice/astronomical-ring-among-blossoms.mp3"
   },
   {
    "id": "orchard-over-braided-roots",
@@ -468,7 +489,9 @@
      0.55
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.75,
+   "voice": "voice/orchard-over-braided-roots.mp3"
   },
   {
    "id": "labyrinth-seen-from-above",
@@ -518,7 +541,9 @@
      0.55
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.25,
+   "voice": "voice/labyrinth-seen-from-above.mp3"
   },
   {
    "id": "robotic-fox-in-the-forest",
@@ -557,7 +582,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 4.0,
+   "voice": "voice/robotic-fox-in-the-forest.mp3"
   },
   {
    "id": "dragon-under-violet-crystal",
@@ -597,7 +624,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.45,
+   "voice": "voice/dragon-under-violet-crystal.mp3"
   },
   {
    "id": "robotic-stag-in-the-snow",
@@ -638,7 +667,9 @@
    },
    "dwell": 0.7,
    "note": "832x464 source: shown framed over an ambient blur",
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.4,
+   "voice": "voice/robotic-stag-in-the-snow.mp3"
   },
   {
    "id": "mechanical-seed-opening",
@@ -678,7 +709,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.65,
+   "voice": "voice/mechanical-seed-opening.mp3"
   },
   {
    "id": "weathered-dragon-scale",
@@ -728,7 +761,9 @@
      0.5
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.95,
+   "voice": "voice/weathered-dragon-scale.mp3"
   },
   {
    "id": "scale-edge-bronze-and-violet",
@@ -768,7 +803,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.6,
+   "voice": "voice/scale-edge-bronze-and-violet.mp3"
   },
   {
    "id": "moth-wing-of-circuitry",
@@ -818,7 +855,9 @@
      0.5
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.8,
+   "voice": "voice/moth-wing-of-circuitry.mp3"
   },
   {
    "id": "wing-cells-lit-from-within",
@@ -858,7 +897,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.7,
+   "voice": "voice/wing-cells-lit-from-within.mp3"
   },
   {
    "id": "wing-veins-with-tiny-flowers",
@@ -898,7 +939,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.3,
+   "voice": "voice/wing-veins-with-tiny-flowers.mp3"
   },
   {
    "id": "amethyst-lattice",
@@ -938,7 +981,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 4.6,
+   "voice": "voice/amethyst-lattice.mp3"
   },
   {
    "id": "two-root-systems-meeting",
@@ -987,7 +1032,9 @@
      0.5
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.6,
+   "voice": "voice/two-root-systems-meeting.mp3"
   },
   {
    "id": "a-knot-of-light",
@@ -1026,7 +1073,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.05,
+   "voice": "voice/a-knot-of-light.mp3"
   },
   {
    "id": "pollen-spheres-drifting",
@@ -1066,7 +1115,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.1,
+   "voice": "voice/pollen-spheres-drifting.mp3"
   },
   {
    "id": "spore-chambers-on-a-branch",
@@ -1106,7 +1157,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.6,
+   "voice": "voice/spore-chambers-on-a-branch.mp3"
   },
   {
    "id": "membranes-and-bubbles",
@@ -1146,7 +1199,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.65,
+   "voice": "voice/membranes-and-bubbles.mp3"
   },
   {
    "id": "a-cell-opening-onto-stars",
@@ -1185,7 +1240,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.6,
+   "voice": "voice/a-cell-opening-onto-stars.mp3"
   },
   {
    "id": "crystal-fiddlehead-unfurling",
@@ -1235,7 +1292,9 @@
      0.42
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.6,
+   "voice": "voice/crystal-fiddlehead-unfurling.mp3"
   },
   {
    "id": "dew-on-a-blue-fern",
@@ -1274,7 +1333,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.3,
+   "voice": "voice/dew-on-a-blue-fern.mp3"
   },
   {
    "id": "ripples-on-a-woodland-pool",
@@ -1314,7 +1375,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.75,
+   "voice": "voice/ripples-on-a-woodland-pool.mp3"
   },
   {
    "id": "fern-rising-from-quartz",
@@ -1354,7 +1417,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.5,
+   "voice": "voice/fern-rising-from-quartz.mp3"
   },
   {
    "id": "a-seed-of-light-in-crystal",
@@ -1403,7 +1468,9 @@
      0.48
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.9,
+   "voice": "voice/a-seed-of-light-in-crystal.mp3"
   },
   {
    "id": "quartz-petals-opening",
@@ -1443,7 +1510,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.6,
+   "voice": "voice/quartz-petals-opening.mp3"
   },
   {
    "id": "crystalline-lilies",
@@ -1482,7 +1551,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.0,
+   "voice": "voice/crystalline-lilies.mp3"
   },
   {
    "id": "paper-white-forest-one-firefly",
@@ -1522,7 +1593,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.65,
+   "voice": "voice/paper-white-forest-one-firefly.mp3"
   },
   {
    "id": "blue-forest-in-a-bowl-of-mist",
@@ -1562,7 +1635,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.55,
+   "voice": "voice/blue-forest-in-a-bowl-of-mist.mp3"
   },
   {
    "id": "turquoise-travertine-terraces",
@@ -1601,7 +1676,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.2,
+   "voice": "voice/turquoise-travertine-terraces.mp3"
   },
   {
    "id": "glacier-water-through-a-canyon",
@@ -1641,7 +1718,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.55,
+   "voice": "voice/glacier-water-through-a-canyon.mp3"
   },
   {
    "id": "cave-mouth-onto-a-canyon",
@@ -1680,7 +1759,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.15,
+   "voice": "voice/cave-mouth-onto-a-canyon.mp3"
   },
   {
    "id": "black-shore-glowing-crystals",
@@ -1730,7 +1811,9 @@
      0.45
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.05,
+   "voice": "voice/black-shore-glowing-crystals.mp3"
   },
   {
    "id": "veins-of-light-under-a-red-sky",
@@ -1769,7 +1852,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.3,
+   "voice": "voice/veins-of-light-under-a-red-sky.mp3"
   },
   {
    "id": "a-coral-wave-rising",
@@ -1809,7 +1894,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.7,
+   "voice": "voice/a-coral-wave-rising.mp3"
   },
   {
    "id": "a-glowing-river-at-dusk",
@@ -1848,7 +1935,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.6,
+   "voice": "voice/a-glowing-river-at-dusk.mp3"
   },
   {
    "id": "red-cloud-cataclysm",
@@ -1887,7 +1976,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.05,
+   "voice": "voice/red-cloud-cataclysm.mp3"
   },
   {
    "id": "fragments-around-a-tree",
@@ -1937,7 +2028,9 @@
      0.45
     ]
    },
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.65,
+   "voice": "voice/fragments-around-a-tree.mp3"
   },
   {
    "id": "a-great-head-a-tree-a-child",
@@ -1977,7 +2070,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.2,
+   "voice": "voice/a-great-head-a-tree-a-child.mp3"
   },
   {
    "id": "floating-city-a-face-two-children",
@@ -2017,7 +2112,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 1.25,
+   "voice": "voice/floating-city-a-face-two-children.mp3"
   },
   {
    "id": "two-faces-and-a-red-tree",
@@ -2057,7 +2154,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.5,
+   "voice": "voice/two-faces-and-a-red-tree.mp3"
   },
   {
    "id": "a-watcher-before-a-violet-sky",
@@ -2097,7 +2196,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.3,
+   "voice": "voice/a-watcher-before-a-violet-sky.mp3"
   },
   {
    "id": "mid-mountain-twilight",
@@ -2137,7 +2238,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.1,
+   "voice": "voice/mid-mountain-twilight.mp3"
   },
   {
    "id": "purple-peaks-and-one-star",
@@ -2177,7 +2280,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.25,
+   "voice": "voice/purple-peaks-and-one-star.mp3"
   },
   {
    "id": "a-sea-of-clouds",
@@ -2217,7 +2322,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 4.1,
+   "voice": "voice/a-sea-of-clouds.mp3"
   },
   {
    "id": "appalachian-ridges-at-amber-dusk",
@@ -2257,7 +2364,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 4.75,
+   "voice": "voice/appalachian-ridges-at-amber-dusk.mp3"
   },
   {
    "id": "moonlit-summit",
@@ -2297,7 +2406,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 2.5,
+   "voice": "voice/moonlit-summit.mp3"
   },
   {
    "id": "moonlit-mountain-lake",
@@ -2337,7 +2448,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 3.55,
+   "voice": "voice/moonlit-mountain-lake.mp3"
   },
   {
    "id": "calm-valley-under-the-moon",
@@ -2377,7 +2490,9 @@
     }
    },
    "dwell": 0.7,
-   "captionStatus": "confirmed"
+   "captionStatus": "confirmed",
+   "voiceDuration": 4.75,
+   "voice": "voice/calm-valley-under-the-moon.mp3"
   }
  ]
 }
