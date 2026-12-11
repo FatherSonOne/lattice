@@ -170,7 +170,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 2.6
+   "dwell": 2.6,
+   "captionStatus": "confirmed"
   },
   {
    "id": "flooded-woodland-low-sun",
@@ -209,7 +210,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "pines-in-shafts-of-light",
@@ -248,7 +250,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "stone-guardians-in-the-falls",
@@ -286,7 +289,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 1.8
+   "dwell": 1.8,
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-guardian-asleep-under-moss",
@@ -325,7 +329,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 1.8
+   "dwell": 1.8,
+   "captionStatus": "confirmed"
   },
   {
    "id": "oracle-machine-in-the-roots",
@@ -373,7 +378,8 @@
      0.45,
      0.5
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "astronomical-ring-among-blossoms",
@@ -411,7 +417,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "orchard-over-braided-roots",
@@ -460,7 +467,8 @@
      0.5,
      0.55
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "labyrinth-seen-from-above",
@@ -509,7 +517,8 @@
      0.5,
      0.55
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "robotic-fox-in-the-forest",
@@ -547,7 +556,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "dragon-under-violet-crystal",
@@ -586,7 +596,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "robotic-stag-in-the-snow",
@@ -626,7 +637,8 @@
     }
    },
    "dwell": 0.7,
-   "note": "832x464 source: shown framed over an ambient blur"
+   "note": "832x464 source: shown framed over an ambient blur",
+   "captionStatus": "confirmed"
   },
   {
    "id": "mechanical-seed-opening",
@@ -665,7 +677,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "weathered-dragon-scale",
@@ -714,7 +727,8 @@
      0.5,
      0.5
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "scale-edge-bronze-and-violet",
@@ -753,7 +767,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "moth-wing-of-circuitry",
@@ -802,7 +817,8 @@
      0.4,
      0.5
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "wing-cells-lit-from-within",
@@ -841,7 +857,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "wing-veins-with-tiny-flowers",
@@ -880,7 +897,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "amethyst-lattice",
@@ -919,7 +937,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "two-root-systems-meeting",
@@ -967,7 +986,8 @@
      0.5,
      0.5
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-knot-of-light",
@@ -1005,7 +1025,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "pollen-spheres-drifting",
@@ -1044,7 +1065,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "spore-chambers-on-a-branch",
@@ -1083,7 +1105,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "membranes-and-bubbles",
@@ -1122,7 +1145,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-cell-opening-onto-stars",
@@ -1160,7 +1184,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "crystal-fiddlehead-unfurling",
@@ -1209,7 +1234,8 @@
      0.6,
      0.42
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "dew-on-a-blue-fern",
@@ -1247,7 +1273,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "ripples-on-a-woodland-pool",
@@ -1286,7 +1313,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "fern-rising-from-quartz",
@@ -1325,7 +1353,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-seed-of-light-in-crystal",
@@ -1373,7 +1402,8 @@
      0.5,
      0.48
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "quartz-petals-opening",
@@ -1412,7 +1442,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "crystalline-lilies",
@@ -1450,7 +1481,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "paper-white-forest-one-firefly",
@@ -1489,7 +1521,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "blue-forest-in-a-bowl-of-mist",
@@ -1528,7 +1561,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "turquoise-travertine-terraces",
@@ -1566,7 +1600,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "glacier-water-through-a-canyon",
@@ -1605,7 +1640,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "cave-mouth-onto-a-canyon",
@@ -1643,7 +1679,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "black-shore-glowing-crystals",
@@ -1692,7 +1729,8 @@
      0.55,
      0.45
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "veins-of-light-under-a-red-sky",
@@ -1730,7 +1768,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-coral-wave-rising",
@@ -1769,7 +1808,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-glowing-river-at-dusk",
@@ -1807,7 +1847,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "red-cloud-cataclysm",
@@ -1845,7 +1886,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "fragments-around-a-tree",
@@ -1894,7 +1936,8 @@
      0.5,
      0.45
     ]
-   }
+   },
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-great-head-a-tree-a-child",
@@ -1933,7 +1976,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "floating-city-a-face-two-children",
@@ -1972,7 +2016,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "two-faces-and-a-red-tree",
@@ -2011,7 +2056,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-watcher-before-a-violet-sky",
@@ -2050,7 +2096,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "mid-mountain-twilight",
@@ -2089,7 +2136,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "purple-peaks-and-one-star",
@@ -2128,7 +2176,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "a-sea-of-clouds",
@@ -2167,7 +2216,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "appalachian-ridges-at-amber-dusk",
@@ -2206,7 +2256,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "moonlit-summit",
@@ -2245,7 +2296,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "moonlit-mountain-lake",
@@ -2284,7 +2336,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   },
   {
    "id": "calm-valley-under-the-moon",
@@ -2323,7 +2376,8 @@
      "fit": "cover"
     }
    },
-   "dwell": 0.7
+   "dwell": 0.7,
+   "captionStatus": "confirmed"
   }
  ]
 }

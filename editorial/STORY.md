@@ -9,7 +9,7 @@ Approved by Frankie on 2026-12-11 ("looks good - build it") on the defaults in t
 - Only "Appalachian" is named on screen. No people, dates or other places.
 - Title "Lattice" (working). Repo `lattice`. Proposed domain lattice.qntmecos.com: ask before any DNS change.
 - 54 scenes in 7 movements. Signature move: the aperture "through" transition.
-- All titles and captions stay `working` until Frankie confirms them line by line.
+- 2026-12-11: Frankie confirmed all 54 captions ("captions are good"); `captionStatus: confirmed`. Scene titles, movement names and palette names stay `working`.
 
 ## Logline
 
