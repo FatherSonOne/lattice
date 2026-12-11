@@ -52,6 +52,7 @@
   </div>
   <div class="seam seam-contour" aria-hidden="true"></div>
   <section id="closing" class="closing" aria-labelledby="closing-title">
+    <div class="ink-drawing" aria-hidden="true"><img alt="" src="ink/0181-roots-ink.webp" width="1400" height="788" decoding="async"></div>
     <p class="eyebrow">The palette of the journey</p>
     <h2 id="closing-title">Basalt and <em>bone</em></h2>
     <p class="closing-note">Five colours sampled from the plates: the black shore, the pine shadow, the wing's violet, the vein's coral glow and the pale crystal forest.</p>
@@ -76,5 +77,11 @@
 </dialog>
 <script type="module" src="journey.js"></script>
 <script defer src="seams.js"></script>
+<script type="module">
+  // Mount the closing ink only once the journey has laid out its track, or it would paint unseen at load.
+  import { mountPaintedDrawings } from './ink.js';
+  const mount = () => mountPaintedDrawings(document.querySelector('#closing'));
+  if (window.__lattice) mount(); else addEventListener('lattice:ready', mount, { once: true });
+</script>
 </body>
 </html>

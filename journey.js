@@ -261,3 +261,4 @@ addEventListener('hashchange', jump);
 setMode();
 if (location.hash) requestAnimationFrame(jump);
 window.__lattice = { plan, duration, timeAt, yAt, shots, locate };
+dispatchEvent(new Event('lattice:ready'));
